@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Calorie Counter",
+  "description": "A simple calories counter app that uses the Gemini API to estimate the calories for various food items you list.",
+  "requestFramePermissions": []
+}
